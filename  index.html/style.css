@@ -1,0 +1,63 @@
+ @import url('https://fonts.cdnfonts.com/css/gill-sans');
+  body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+    background-color: #b1ebe3;
+    color: #b8b8b8;
+  }
+
+  .header {
+    background-color: #3A49A5;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 1.4em;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th {
+    background-color: #3A49A5;
+    color: #AEB5E1;
+    padding: 12px;
+    font-weight: 500;
+    text-align: left;
+    font-size: 0.9em;
+  }
+
+  td {
+    background-color: #3B3B3B;
+    padding: 14px 12px;
+    font-size: 1.1em;
+    border-bottom: 2px solid #2E2E2E;
+  }
+
+  .delay {
+    color: #E74C3C;
+    font-weight: bold;
+  }
+
+  .note {
+    background-color: #3A49A5;
+    color: white;
+    padding: 18px;
+    font-size: 0.9em;
+    text-align: left;
+    line-height: 1.5em;
+  }
+
+  .old-time {
+    color: #888;
+    text-decoration: line-through;
+    margin-right: 4px;
+  }
+  
+
+body {
+      background-color: #a66565; /* lichtgrijs */
+    }
